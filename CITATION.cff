@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them using this metadata. Cite the Copenhagen Ugaritic Corpus and other source data separately."
+type: software
+title: "Ugarit and Digital Humanities: a 3-hour workshop"
+abstract: "Workshop materials for studying ancient texts with data science and digital humanities methods, using the Late Bronze Age corpus of Ugarit as a case study."
+authors:
+  - family-names: Sosnovshchenko
+    given-names: Oleksandr
+    orcid: "https://orcid.org/0009-0004-3846-8829"
+repository-code: "https://github.com/alexsosn/ugarit-dh-workshop"
+license: MIT
+keywords:
+  - "Ugaritic"
+  - "digital humanities"
+  - "teaching materials"
